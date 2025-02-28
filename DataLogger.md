@@ -9,7 +9,7 @@ This program runs four sensors and saves the measurement data as a file.
 ## Encoder
 
 ## Distance Sensor
-### Setting
+### Setting Distance
 ![settings_distance](https://github.com/higherlander00/doc/blob/main/DataLogger/settings_distance.jpg)
 
 설정 -> Distance -> Port
@@ -22,14 +22,14 @@ This program runs four sensors and saves the measurement data as a file.
 
 ### Start
 
-When you press the "Start" button, the device's serial number and measured distance will be displayed.
+When you press the **`Start`** button, the device's serial number and measured distance will be displayed.
 
 ![distance_start](https://github.com/higherlander00/doc/blob/main/DataLogger/distance_start.jpg)
 
 
 ## 2D Lidar Sensor
-### Setting
-![settings_distance](https://github.com/higherlander00/doc/blob/main/DataLogger/settings_lidar_left.jpg)
+### Setting 2D Lidar
+![settings_lidar_left](https://github.com/higherlander00/doc/blob/main/DataLogger/settings_lidar_left.jpg)
 
 설정 -> Lidar Left -> IP
 
@@ -37,7 +37,7 @@ When you press the "Start" button, the device's serial number and measured dista
 
 ### Start
 
-When you press the "Start" button, the device's name and scan count will be displayed.
+When you press the **`Start`** button, the device's name and scan count will be displayed.
 
 ![lidar_left_start](https://github.com/higherlander00/doc/blob/main/DataLogger/lidar_left_start.jpg)
 
@@ -45,3 +45,24 @@ When you press the "Start" button, the device's name and scan count will be disp
 Save the information you set as default settings.
 
 ![save_settings](https://github.com/higherlander00/doc/blob/main/DataLogger/save_settings.jpg)
+
+## Start All
+
+You can start and stop all sensors with the **`Start All`** button.
+
+## Save Log
+
+### Setting Log Data Format
+![settings_log](https://github.com/higherlander00/doc/blob/main/DataLogger/settings_log.jpg)
+
+설정 -> Log -> Format
+
+![settings_log_format](https://github.com/higherlander00/doc/blob/main/DataLogger/settings_log_format.jpg)
+
+If all sensors are running, you can start to save measurement data with the **`Save Log`** button.
+
+When logging begins, the sensors' Start buttons are disabled.
+
+If you press the **`Save Log`** button again, logging will end with the following message box.
+
+![log_message_box](https://github.com/higherlander00/doc/blob/main/DataLogger/log_message_box.jpg)
