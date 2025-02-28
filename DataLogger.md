@@ -6,6 +6,12 @@ This program runs four sensors and saves the measurement data as a file.
 
 ![DataLogger.exe](https://github.com/higherlander00/doc/blob/main/DataLogger/DataLogger.jpg)
 
+## [How To Use](README_howto.txt)
+
+## DataLogger
+
+![DataLogger.exe](https://github.com/higherlander00/doc/blob/main/DataLogger/DataLogger.jpg)
+
 ## Encoder
 
 ## Distance Sensor
