@@ -28,3 +28,20 @@ When you press the "Start" button, the device's serial number and measured dista
 
 
 ## 2D Lidar Sensor
+### Setting
+![settings_distance](https://github.com/higherlander00/doc/blob/main/DataLogger/settings_lidar_left.jpg)
+
+설정 -> Lidar Left -> IP
+
+![settings_lidar_left_ip](https://github.com/higherlander00/doc/blob/main/DataLogger/settings_lidar_left_ip.jpg)
+
+### Start
+
+When you press the "Start" button, the device's name and scan count will be displayed.
+
+![lidar_left_start](https://github.com/higherlander00/doc/blob/main/DataLogger/lidar_left_start.jpg)
+
+## Save Settings
+Save the information you set as default settings.
+
+![save_settings](https://github.com/higherlander00/doc/blob/main/DataLogger/save_settings.jpg)
