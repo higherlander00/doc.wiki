@@ -13,6 +13,23 @@ Main window
 
 ![DataLogger.exe](https://github.com/higherlander00/doc/blob/main/DataLogger/DataLogger.jpg)
 
+## Convert Log (bin -> txt)
+Converts logs saved in `.bin` file format to `.txt` file format.
+
+### Select Log
+파일 -> 로그 선택
+
+![file_log_select](https://github.com/higherlander00/doc/blob/main/DataLogger/file_log_select.jpg)
+
+![file_log_select_dlg](https://github.com/higherlander00/doc/blob/main/DataLogger/file_log_select_dlg.jpg)
+
+### Convert Log
+파일 -> 로그 텍스트로 저장
+
+![file_log_convert](https://github.com/higherlander00/doc/blob/main/DataLogger/file_log_convert.jpg)
+
+![file_log_convert_dlg](https://github.com/higherlander00/doc/blob/main/DataLogger/file_log_convert_dlg.jpg)
+
 ## Encoder
 
 ## Distance Sensor
